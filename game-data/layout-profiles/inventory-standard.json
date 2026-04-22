@@ -1,0 +1,13 @@
+{
+  "id": "inventory-standard",
+  "name": "Inventory Standard (6x5)",
+  "containerKind": "inventory",
+  "width": 680,
+  "height": 620,
+  "rows": 5,
+  "cols": 6,
+  "slotSize": 88,
+  "gap": 8,
+  "startX": 56,
+  "startY": 94
+}

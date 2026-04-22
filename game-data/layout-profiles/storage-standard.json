@@ -1,0 +1,13 @@
+{
+  "id": "storage-standard",
+  "name": "Storage Standard (8x5)",
+  "containerKind": "storage",
+  "width": 930,
+  "height": 640,
+  "rows": 5,
+  "cols": 8,
+  "slotSize": 88,
+  "gap": 8,
+  "startX": 52,
+  "startY": 88
+}

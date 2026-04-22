@@ -1,0 +1,29 @@
+{
+  "id": "storage-fixture-page-2",
+  "containerKind": "storage",
+  "sourceKind": "import",
+  "layoutProfileId": "storage-standard",
+  "createdAt": "2026-04-21T12:00:00.000Z",
+  "pages": [
+    {
+      "pageIndex": 1,
+      "assetId": "storage-fixture-page-2-asset",
+      "path": "game-data/fixtures/storage-page-2.ppm",
+      "detections": [
+        {
+          "slotIndex": 0,
+          "itemId": "brightshroom",
+          "quantity": 2,
+          "quality": "normal",
+          "confidence": 0.81,
+          "bbox": { "x": 52, "y": 88, "width": 88, "height": 88 },
+          "candidates": [
+            { "itemId": "brightshroom", "confidence": 0.81 },
+            { "itemId": "sweet_leaf", "confidence": 0.45 }
+          ],
+          "corrected": false
+        }
+      ]
+    }
+  ]
+}

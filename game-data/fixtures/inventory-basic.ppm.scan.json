@@ -1,0 +1,42 @@
+{
+  "id": "inventory-fixture-sidecar",
+  "containerKind": "inventory",
+  "sourceKind": "import",
+  "layoutProfileId": "inventory-standard",
+  "createdAt": "2026-04-21T12:00:00.000Z",
+  "pages": [
+    {
+      "pageIndex": 0,
+      "assetId": "inventory-fixture-sidecar-asset",
+      "path": "game-data/fixtures/inventory-basic.ppm",
+      "detections": [
+        {
+          "slotIndex": 0,
+          "itemId": "fiber",
+          "quantity": 24,
+          "quality": "normal",
+          "confidence": 0.96,
+          "bbox": { "x": 56, "y": 94, "width": 88, "height": 88 },
+          "candidates": [
+            { "itemId": "fiber", "confidence": 0.96 },
+            { "itemId": "sweet_leaf", "confidence": 0.48 }
+          ],
+          "corrected": false
+        },
+        {
+          "slotIndex": 1,
+          "itemId": "apple",
+          "quantity": 4,
+          "quality": "star",
+          "confidence": 0.88,
+          "bbox": { "x": 152, "y": 94, "width": 88, "height": 88 },
+          "candidates": [
+            { "itemId": "apple", "confidence": 0.88 },
+            { "itemId": "apple_jam", "confidence": 0.59 }
+          ],
+          "corrected": false
+        }
+      ]
+    }
+  ]
+}
